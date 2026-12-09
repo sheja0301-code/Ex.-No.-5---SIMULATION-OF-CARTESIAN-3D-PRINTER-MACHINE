@@ -61,12 +61,16 @@
 ## Output:
 ## X Axis Assembly
 <img width="827" height="806" alt="Screenshot 2026-12-09 112713" src="https://github.com/user-attachments/assets/b98f37dc-14a4-40a9-824e-4bc857ffd84c" />
+
 ## Y Axis Assembly
 <img width="820" height="802" alt="Screenshot 2026-12-09 112723" src="https://github.com/user-attachments/assets/789629f1-2c28-43d9-a073-de86966cc930" />
+
 ## Z Axis Assembly
 <img width="823" height="775" alt="Screenshot 2026-12-09 112742" src="https://github.com/user-attachments/assets/7e1de51c-a2b0-4f57-a37c-45c8e9b69de3" />
+
 ## Complete Assembly
 <img width="821" height="787" alt="Screenshot 2026-12-09 112752" src="https://github.com/user-attachments/assets/d057b533-c3e9-4d9a-8cab-d10b5389f875" />
+
 ## Playing with Axes
 <img width="780" height="667" alt="Screenshot 2026-12-09 112801" src="https://github.com/user-attachments/assets/f57fd7bb-7d9f-44ed-be0f-d758715230b2" />
 
